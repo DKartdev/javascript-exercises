@@ -1,27 +1,32 @@
-const repeatString = function(a , b) {
-    //repeats string given number of times and print error if negative number 
+ function repeatString(string, num) {
+    
+         let stringAdd = string;
+         let result;
 
+        for(let i = 0; i < num; i++){
+          
+            result  = string + stringAdd
+          
+           
+           //this says result is string
+           //what does need to be repeated 3 times
+           
 
-
-
-
-    if(b >= 0 ){
-      
-        for(let i = 0; i >= b; i++){
-           result =  console.log(a);
-              return result;
-        }
+        }   
       
      
-        
-    } else if (b < 0){
-         console.log("ERROR")
-    }
+        return result 
+         
+     
+    
+
     
 
 
 
 };
+
+
 
 // Do not edit below this line
 module.exports = repeatString;
