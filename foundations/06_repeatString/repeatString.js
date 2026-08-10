@@ -1,17 +1,21 @@
  function repeatString(string, num) {
-     let res = "";    
+let res = "";    
           
-     if (num < 0  ){
-        res = "ERROR"
-           
-         }
-else (num >= 0)
- for(let i = 0; i < num; i++){
+if (num < 0  ){
         
-res = res + string//res += string better way to write it 
-}  
-               
-   return  res        
+   res = "ERROR"
+           
+}
+else (num >= 0)
+
+for(let i = 0; i < num; i++){
+
+  res = res + string//res += string better way to write it 
+
+
+}            
+return  res  
+
 };
 
 
