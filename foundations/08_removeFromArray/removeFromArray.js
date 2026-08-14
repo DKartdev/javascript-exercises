@@ -1,8 +1,8 @@
-const removeFromArray = function(array, elementTodelete) {
+const removeFromArray = function(array, elementsTodelete) {
 
 
 const newArray = array.filter( (element) =>  {
-return element != elementTodelete})
+return element != elementsTodelete})
 
  
 return newArray
