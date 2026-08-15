@@ -1,20 +1,42 @@
 const sumAll = function(arg1, arg2) {
 
 
-// create array from arg 1 to arg 2 
-//order them from smalest to largest 
-// sum them together
-//return the result 
-const arrayRange = (arg1, arg2, step) =>
+    let range;
+    let arrayRange;
+if (arg1 < arg2){
+    arrayRange = (arg1, arg2, step) =>
+
+    
     Array.from(
     { length: (arg2 - arg1) / step + 1 },
     (value, index) => arg1 + index * step
     );
 
+       range = arrayRange(arg1, arg2, 1);
+}
+else if (arg1 > arg2){
+     arrayRange = (arg1, arg2, step) =>
+Array.from(
+    { length: (arg1 - arg2) / step + 1 },
+    (value, index) => arg2 + index * step
+    );
+   range = arrayRange(arg1, arg2, 1);
+}
 
-    let range = arrayRange(arg1, arg2, 1);
 
-   let sortedRange =  range.sort(function(a, b){return a-b})//this function
+let sortedRange =  range.sort(function(a, b){return a-b})
+
+
+    //let range = arrayRange(arg1, arg2, 1);
+
+    // sasorto ar if condition 
+
+   // if (arg1 > arg2){
+   //
+//
+//}
+
+   //let sortedRange =  range.sort(function(a, b){return a-b})//this function
    // checks if numbers ar sorted correctly even if 
    // there are nummbers like 100 and 40 otherwise it will 
    // see 100 and say its smaller than 40 because of the frst
