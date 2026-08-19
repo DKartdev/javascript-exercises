@@ -17,8 +17,11 @@ return isALeapyear = true
 
 }
 
-else if (year % 100 == 0 ){
+if (year % 100 == 0 ){
  return isALeapyear = false
+}
+else{
+    return isALeapyear = false
 }
 
 }
