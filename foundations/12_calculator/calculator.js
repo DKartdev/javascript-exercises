@@ -14,8 +14,10 @@ array.reduce((acc, curr) => acc + curr
 	
 ,0)};
 
-const multiply = function(a, b) {
-return a * b
+const multiply = function(array) {
+array.reduce((acc, curr) => acc * curr
+	
+,0)
 };
 
 const power = function(a, b) {

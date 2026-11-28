@@ -1,4 +1,15 @@
-const palindromes = function () {
+const palindromes = function (str) {
+let rev = str.split("").reverse().join("");
+
+    if (rev == str) {
+        return true
+    }
+    return false
+
+
+
+
+
 
 };
 
