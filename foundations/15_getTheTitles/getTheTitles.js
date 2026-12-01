@@ -16,12 +16,12 @@ const books = [
 const getTheTitles = function(arr) { 
     
 
-const bookArr =  arr.reduce((total, currVal) => {
+const bookArr =  arr.reduce((total, currVal) => 
 
-return [currVal.title] }, [])
+  [currVal.title] ,[])
 
 
-
+return bookArr
 }
 
 
